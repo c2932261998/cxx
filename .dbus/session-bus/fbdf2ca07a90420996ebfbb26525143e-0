@@ -1,0 +1,8 @@
+# This file allows processes on the machine with id fbdf2ca07a90420996ebfbb26525143e using 
+# display :0 to find the D-Bus session bus with the below address.
+# If the DBUS_SESSION_BUS_ADDRESS environment variable is set, it will
+# be used rather than this file.
+# See "man dbus-launch" for more details.
+DBUS_SESSION_BUS_ADDRESS='unix:abstract=/tmp/dbus-ICI4dg7bqU,guid=42312cfbc38ed1444a4449f569ba0a81'
+DBUS_SESSION_BUS_PID=2202
+DBUS_SESSION_BUS_WINDOWID=6291457
